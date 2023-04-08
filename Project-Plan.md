@@ -105,7 +105,7 @@ Not entirely known from the start, but I'm going to:
 - Create temporary folders for the output from attempts of analyses, deleting them when moving on if no longer needed (keeping a track in the Wiki of what I have already done/changed).
 - Store the files for the project in my home folder. If space runs out on that, I will create a personal folder in the project directory to store output from analyses I have already run, then continue with trying new ones in my home folder. 
 
-## Potential file structure:
+## Potential file structure
 - 00_data
     - 00_raw_data
     - 01_metadata
@@ -120,7 +120,7 @@ Not entirely known from the start, but I'm going to:
     - 01_step 2
     - 0X_etc
 
-## Naming Conventions:
+## Naming Conventions
 folders: 0X_name
 
 data files (raw data is kept in separate folder with original names, but when making links to it the format is): data_[description: no caps, '_' separated words]
