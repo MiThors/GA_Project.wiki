@@ -121,6 +121,8 @@ Not entirely known from the start, but I'm going to:
     - 0X_etc
 
 ## Naming Conventions
+Where I say "no caps" I mean the words are not capitalised, abbreviations such as DNA are allowed. 
+
 folders: 0X_name
 
 data files (raw data is kept in separate folder with original names, but when making links to it the format is): data_[description: no caps, '_' separated words]
