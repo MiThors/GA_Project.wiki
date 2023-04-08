@@ -125,7 +125,9 @@ Where I say "no caps" I mean the words are not capitalised, abbreviations such a
 
 folders: 0X_name
 
-data files (raw data is kept in separate folder with original names, but when making links to it the format is): data_[description: no caps, '_' separated words]
+raw DNA data: DNA_trimmed_D[1 or 3: which site in the original paper they were taken from]_[1 or 2: for forward and reverse strands]
+
+data linking to raw data elsewhere: data_[description: no caps, '_' separated words]
 
 code: 0X_[step name: no caps, '_' separated words]
 
