@@ -15,5 +15,7 @@ I've added the raw data files, soft linked.
 # 2023/04/12
 I've added the metadata file from NCBI. 
 
+Now I'm moving on to quality control. It's a GUI program, not a script. So I'm going to be doing that on Solander.
+
 
 
