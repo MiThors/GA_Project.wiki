@@ -15,7 +15,11 @@ I've added the raw data files, soft linked.
 # 2023/04/12
 I've added the metadata file from NCBI. 
 
-Now I'm moving on to quality control. It's a GUI program, not a script. So I'm going to be doing that on Solander.
+Now I'm moving on to quality control. 
+
+I forgot how module loading worked, and tried doing this on Solander instead, which obviously didn't work since it didn't have access to the original data files. Thankfully I thought to look up which softwares are installed on uppmax before I started doing something crazy like moving the large data files. So, I'm going to try it on the command line first, since I have no idea what it produces, and then if it can be done in a batch file I will do so.
+
+It can be done in a batch file, so time to do that.
 
 
 
