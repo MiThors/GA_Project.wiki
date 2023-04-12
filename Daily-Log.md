@@ -31,3 +31,5 @@ So currently I am only running one file, and the way it uses multiple cores is t
 Hm, copying the files from the temporary Snowy storage back to my analyses folder isn't working.
 
 Ah, I need to specify the output with `-o` or else it puts them in the folder with the data, which I was not noticing. Having done that, it seems to be working, so I should be able to run it now. 
+
+Success! 
