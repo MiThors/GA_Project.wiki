@@ -20,7 +20,9 @@ So, I have moved on to the trimming step.
 For Trimmomatic:
 * It's paired-end
 * Name output files
-* Add `.gz` to the end of the output files, so the program zips them. 
+* Add `.gz` to the end of the output files, so the program zips them.
+
+I've actually decided to quickly see if I can do metagenome assembly first instead. Because that's only run on the DNA, and that's already pre-processed. So I can try and get that to work first, then while that's running for the 6 hours I can trim the RNA so it'll be ready for the future. 
 
 # 2023/04/12
 I've added the metadata file from NCBI. 
