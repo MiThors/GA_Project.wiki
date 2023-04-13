@@ -123,15 +123,17 @@ Not entirely known from the start, but I'm going to:
 ## Naming Conventions
 Where I say "no caps" I mean the words are not capitalised, abbreviations such as DNA are allowed. 
 
-folders: 0X_name
+folders: XX_[name: no caps, '_' separated words]
 
 raw DNA data: DNA_trimmed_D[1 or 3: which site in the original paper they were taken from]_[1 or 2: for forward and reverse strands]
 
 data linking to raw data elsewhere: data_[description: no caps, '_' separated words]
 
-code: 0X_[step name: no caps, '_' separated words]
+code: XX_[step name: no caps, '_' separated words].sh
 
-output files: [software/method name: first word lowercase, any following words capitalised, so spaces or separators]_[description of step: no caps, '_' separated words]_0X
+output files: [software/method name: first word lowercase, any following words capitalised, so spaces or separators]_[description of step: no caps, '_' separated words]_XX
+
+slurm files: slurm_XX_[abbreviation of step name from code: first letters from step name capitalised, if more letters are needed for clarity they should be lower case, no gaps. Example: quality_control becomes QC].out
 
 ## Controlled vocabulary
 If there's any vocabulary around the project that needs specific definitions, I'll put them here for clarity in the future.
