@@ -34,6 +34,8 @@ So I'm going to just try using the parameters from the manual. I know it was seq
 
 Success! Now we just run it for the second half, and then do quality checks on them both.
 
+So when trying to push the trimmed files to git, it failed because they were over the maximum file size. Whoops. So I'll be creating soft links for those instead. In their own folder in data, methinks.
+
 
 
 
