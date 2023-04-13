@@ -89,6 +89,23 @@ I've actually decided to quickly see if I can do metagenome assembly first inste
 
 I should now be ready to do the analysis, so fingers crossed that it runs, and I can work on the trimming.
 
+So apparently megahit makes a new folder for its outputs. So I'm going to change it to tmp_00, and then keep changing them as as I run them. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # 2023/04/12
 I've added the metadata file from NCBI. 
 
