@@ -93,6 +93,7 @@ So apparently megahit makes a new folder for its outputs. So I'm going to change
 
 It is now running, so let's hope that it works! Back to trimmomatic work. 
 
+So I'm going to just try using the parameters from the manual. I know it was sequenced in HiSeq so the TruSeq3 should be alright. 
 
 
 
