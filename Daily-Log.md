@@ -91,6 +91,10 @@ I should now be ready to do the analysis, so fingers crossed that it runs, and I
 
 So apparently megahit makes a new folder for its outputs. So I'm going to change it to tmp_00, and then keep changing them as as I run them. 
 
+It is now running, so let's hope that it works! Back to trimmomatic work. 
+
+
+
 
 
 
