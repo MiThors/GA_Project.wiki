@@ -33,3 +33,11 @@ Hm, copying the files from the temporary Snowy storage back to my analyses folde
 Ah, I need to specify the output with `-o` or else it puts them in the folder with the data, which I was not noticing. Having done that, it seems to be working, so I should be able to run it now. 
 
 Success! 
+
+# 2023/04/13
+I've checked the qualities now, the DNA is very good because it has already been trimmed, and the RNA is poor, and we need to trim them. 
+
+For Trimmomatic:
+* It's paired-end
+* Name output files
+* Add `.gz` to the end of the output files, so the program zips them. 
