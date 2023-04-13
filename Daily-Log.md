@@ -15,6 +15,8 @@ My "raw" notes from working sessions which are more detailed but also messier as
 # 2023/04/13
 I've checked the qualities now, the DNA is very good because it has already been trimmed, and the RNA is poor, and we need to trim them. 
 
+So, I have moved on to the trimming step.
+
 For Trimmomatic:
 * It's paired-end
 * Name output files
