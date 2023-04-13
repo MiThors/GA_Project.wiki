@@ -87,6 +87,8 @@ I've actually decided to quickly see if I can do metagenome assembly first inste
     `-h/--help                               print the usage message`
     `-v/--version                            print version`
 
+I should now be ready to do the analysis, so fingers crossed that it runs, and I can work on the trimming.
+
 # 2023/04/12
 I've added the metadata file from NCBI. 
 
