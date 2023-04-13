@@ -12,10 +12,13 @@ My "raw" notes from working sessions which are more detailed but also messier as
 * `sbatch sbatch_script.sh`
 * `squeue -M snowy -u thors`
 
-# 2023/04/08
-Starting on file formats, getting used to git. I'm probably commiting too much, every time I make a new readme in the file structure but 1) "there's no such thing as too many commits" and 2) I'm getting used to using git. 
+# 2023/04/13
+I've checked the qualities now, the DNA is very good because it has already been trimmed, and the RNA is poor, and we need to trim them. 
 
-I've added the raw data files, soft linked.
+For Trimmomatic:
+* It's paired-end
+* Name output files
+* Add `.gz` to the end of the output files, so the program zips them. 
 
 # 2023/04/12
 I've added the metadata file from NCBI. 
@@ -34,10 +37,7 @@ Ah, I need to specify the output with `-o` or else it puts them in the folder wi
 
 Success! 
 
-# 2023/04/13
-I've checked the qualities now, the DNA is very good because it has already been trimmed, and the RNA is poor, and we need to trim them. 
+# 2023/04/08
+Starting on file formats, getting used to git. I'm probably commiting too much, every time I make a new readme in the file structure but 1) "there's no such thing as too many commits" and 2) I'm getting used to using git. 
 
-For Trimmomatic:
-* It's paired-end
-* Name output files
-* Add `.gz` to the end of the output files, so the program zips them. 
+I've added the raw data files, soft linked.
