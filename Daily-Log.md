@@ -32,6 +32,8 @@ It is now running, so let's hope that it works! Back to trimmomatic work.
 
 So I'm going to just try using the parameters from the manual. I know it was sequenced in HiSeq so the TruSeq3 should be alright. 
 
+Success! Now we just run it for the second half, and then do quality checks on them both.
+
 
 
 
