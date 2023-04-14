@@ -8,11 +8,16 @@ My "raw" notes from working sessions which are more detailed but also messier as
 * `git commit -m "[message]"`
 * `git push origin main` -> at the end of sessions
 
+* If it comes up again, the SRA thing ending with 29 is D1, so the other one is D3. 
+
 ## Batch
 * `sbatch sbatch_script.sh`
 * `squeue -M snowy -u thors`
 
-# 2023/04/13
+# 04/14
+Working on sorting out the data again, creating soft links to the trimmed RNA in the data folder but NOT adding them to git. 
+
+# 04/13
 I've checked the qualities now, the DNA is very good because it has already been trimmed, and the RNA is poor, and we need to trim them. 
 
 So, I have moved on to the trimming step.
@@ -36,6 +41,7 @@ Success! Now we just run it for the second half, and then do quality checks on t
 
 So when trying to push the trimmed files to git, it failed because they were over the maximum file size. Whoops. So I'll be creating soft links for those instead. In their own folder in data, methinks.
 
+The lesson here is that github is not the place for data, and I should not have added those files. So I won't do that again, but I don't want to remove the data files either, so I shall just not update with newer versions and only keep it for the names of the raw data and such. And ONLY add analysis outputs if they're under the max size. 
 
 
 
@@ -52,7 +58,8 @@ So when trying to push the trimmed files to git, it failed because they were ove
 
 
 
-# 2023/04/12
+
+# 04/12
 I've added the metadata file from NCBI. 
 
 Now I'm moving on to quality control. 
@@ -69,7 +76,7 @@ Ah, I need to specify the output with `-o` or else it puts them in the folder wi
 
 Success! 
 
-# 2023/04/08
+# 04/08
 Starting on file formats, getting used to git. I'm probably commiting too much, every time I make a new readme in the file structure but 1) "there's no such thing as too many commits" and 2) I'm getting used to using git. 
 
 I've added the raw data files, soft linked.
