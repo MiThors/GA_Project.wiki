@@ -17,6 +17,8 @@ My "raw" notes from working sessions which are more detailed but also messier as
 # 04/14
 Working on sorting out the data again, creating soft links to the trimmed RNA in the data folder but NOT adding them to git. 
 
+Now I think I'll run the metagenome assembly on the D3 data.
+
 # 04/13
 I've checked the qualities now, the DNA is very good because it has already been trimmed, and the RNA is poor, and we need to trim them. 
 
