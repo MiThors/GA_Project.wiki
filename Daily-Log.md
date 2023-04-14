@@ -15,9 +15,11 @@ My "raw" notes from working sessions which are more detailed but also messier as
 * `squeue -M snowy -u thors`
 
 # 04/14
-Working on sorting out the data again, creating soft links to the trimmed RNA in the data folder but NOT adding them to git. 
-
 Now I think I'll run the metagenome assembly on the D3 data.
+
+So I had the review and my trimmed data looks good, and I can run the metagenome assembly on all of the data together. So I am going to do and submit that, and then add the RNA soft links but NOT letting GitHub see them either. I'm not doing to have any more of the data shown, and will have to explain that in a README somewhere.
+
+Running the metagenome assembly now.
 
 # 04/13
 I've checked the qualities now, the DNA is very good because it has already been trimmed, and the RNA is poor, and we need to trim them. 
