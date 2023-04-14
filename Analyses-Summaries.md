@@ -1,6 +1,6 @@
 See [Project Plan](https://github.com/MiThors/GA_Project/wiki/Project-Plan) for my data management, naming conventions and vocabulary, and see [Daily Log](https://github.com/MiThors/GA_Project/wiki/Daily-Log) for my running commentary when doing the analyses for the first time. 
 
-# RNA Preprocessing
+# RNA and DNA Quality Check
 First I used FastQC to obtain a FastQC report for the quality of both the pre-trimmed DNA and the untrimmed RNA.
 
 ## Questions
@@ -15,3 +15,6 @@ The quality of the DNA is high, since it has been trimmed already. The quality o
 
 ### What can generate the issues you observe in your data? Can these cause any problems during subsequent analyses?
 The quality dropping to the end is due to how Illumina sequencing works, if a base is not incorporated in one cluster in cycle, that cluster will then fall behind the rest of the clusters and start calling the wrong nucleotides. Over time, more and more clusters become out of sync, so the real signal from the DNA starts to become harder to detect with time. This will naturally have consequences on subsequent analysis, for example assembly if all the last positions of a sequence are entirely wrong so finding overlaps is harder. And so, those ends of the reads are trimmed. 
+
+# RNA Trimming
+Then I used Trimmomatic to trim the RNA sequences to improve their quality. 
