@@ -20,7 +20,7 @@ The quality dropping to the end is due to how Illumina sequencing works, if a ba
 Then I used Trimmomatic to trim the RNA sequences to improve their quality. 
 
 ## Questions
-###How many reads have been discarded after trimming?
+### How many reads have been discarded after trimming?
 
 ### How can this affect your future analyses and results?
 
