@@ -14,6 +14,16 @@ My "raw" notes from working sessions which are more detailed but also messier as
 * `sbatch sbatch_script.sh`
 * `squeue -M snowy -u thors`
 
+# 04/15
+So the assembly failed, maybe due to a memory error. I have deleted the previous attempts, and will try again.
+
+
+
+
+
+
+
+
 # 04/14
 Now I think I'll run the metagenome assembly on the D3 data.
 
