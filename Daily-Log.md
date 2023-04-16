@@ -14,6 +14,9 @@ My "raw" notes from working sessions which are more detailed but also messier as
 * `sbatch sbatch_script.sh`
 * `squeue -M snowy -u thors`
 
+# 04/16 
+Trying to assemble D1 and D3 in one is failing due to memory and time out, so I am going to do them separately instead. In one batch file, but that should still hopefully help?
+
 # 04/15
 So the assembly failed, maybe due to a memory error. I have deleted the previous attempts, and will try again.
 
