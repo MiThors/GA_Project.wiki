@@ -14,6 +14,9 @@ My "raw" notes from working sessions which are more detailed but also messier as
 * `sbatch sbatch_script.sh`
 * `squeue -M snowy -u thors`
 
+# 04/18
+So, apparently we do want to copy the paper as much as we can, so I should have assembled them together. So that's what I'll do now then.
+
 # 04/16 
 Trying to assemble D1 and D3 in one is failing due to memory and time out, so I am going to do them separately instead. In one batch file, but that should still hopefully help?
 
