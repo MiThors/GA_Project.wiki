@@ -39,7 +39,34 @@ Quast isn't installed on Snowy, so I suppose I just need to run it in the comman
 The TA helped me, I needed to send quast to the file within snowy specifically. So that's running now, and I can move on to checking the quality of the bin. 
 
 ## CheckM
+I need to make the soft links removing the `.` from the names of the bin files first. 
 
+Info on the local database from the help:
+`Create a directory to hold your data, typically this would be found in your storage project.  Also, load the module.
+
+    cd <your storage project>
+    mkdir CheckM_data
+    cd CheckM_data
+    module load bioinfo-tools CheckM/1.1.3
+
+Download the data.  The most recent data version as of this writing is 2015_01_16 from 2015/01/16. This version can be copied from a local
+UPPMAX copy:
+
+    cp -av $CHECKM_DATA/checkm_data_2015_01_16.tar.gz .
+
+An identical remotely hosted version can be downloaded with
+
+    wget https://data.ace.uq.edu.au/public/CheckM_databases/checkm_data_2015_01_16.tar.gz
+
+Once you have the data copied or downloaded, unpack it into its own subdirectory:
+
+    mkdir 2015_01_16
+    cd 2015_01_16
+    tar xzf ../checkm_data_2015_01_16.tar.gz
+
+Then tell CheckM about the data location.
+
+    checkm data setRoot $PWD`
 
 
 
