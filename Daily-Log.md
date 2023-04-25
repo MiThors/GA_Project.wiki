@@ -21,6 +21,8 @@ I messed up, the output tag is what the default names of the bins are, and since
 
 So, note for the future **when using MetaBat, you need to specify the directory AND the name for the bins, or they will be hidden**
 
+I have quickly added a .gitignore file, so I can ignore the large outputs from analyses and such. Which I can always change at a later date if I really want.
+
 Now, with that sorted, I can move on to the quality checks of assembly and binning.
 
 ## Quast
