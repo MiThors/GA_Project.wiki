@@ -14,6 +14,18 @@ My "raw" notes from working sessions which are more detailed but also messier as
 * `sbatch sbatch_script.sh`
 * `squeue -M snowy -u thors`
 
+# 04/25
+The results from the binning didn't show up in the output directory I specified. Which was: `GA_Project/01_analyses/02_binning/tmp/`. Slurm says it got 51 bins, though. 
+
+I messed up, the output tag is what the default names of the bins are, and since I gave it nothing, it starts with a . as defalt for MetaBat so I can't see the output is all.
+
+So, note for the future **when using MetaBat, you need to specify the directory AND the name for the bins, or they will be hidden**
+
+Now, with that sorted, I can move on to the quality checks of assembly and binning.
+
+# 04/19
+I've got MetaBat working, up and running which was quite easy. So I should be able to run the binning now.
+
 # 04/18
 So, apparently we do want to copy the paper as much as we can, so I should have assembled them together. So that's what I'll do now then.
 
