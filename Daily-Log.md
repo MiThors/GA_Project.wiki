@@ -23,6 +23,21 @@ So, note for the future **when using MetaBat, you need to specify the directory 
 
 Now, with that sorted, I can move on to the quality checks of assembly and binning.
 
+## Quast
+For the quality of the assembly.
+
+
+
+
+
+
+
+
+
+
+
+
+
 # 04/19
 I've got MetaBat working, up and running which was quite easy. So I should be able to run the binning now.
 
