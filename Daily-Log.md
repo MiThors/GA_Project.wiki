@@ -36,6 +36,10 @@ Out:
 
 Quast isn't installed on Snowy, so I suppose I just need to run it in the command line? But it's supposed to take about 45 minutes, surely I can't be allowed to do that on Rackham? It's a login node. No, that can't be right.
 
+The TA helped me, I needed to send quast to the file within snowy specifically. So that's running now, and I can move on to checking the quality of the bin. 
+
+## 
+
 
 
 
