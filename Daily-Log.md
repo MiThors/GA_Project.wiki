@@ -28,7 +28,13 @@ Now, with that sorted, I can move on to the quality checks of assembly and binni
 ## Quast
 For the quality of the assembly.
 
+Data:
+00_data/03_assembled_DNA/DNA_assembled.fa.gz
 
+Out:
+01_analyses/03_quality_checks/00_assembly_quality/tmp
+
+Quast isn't installed on Snowy, so I suppose I just need to run it in the command line? But it's supposed to take about 45 minutes, surely I can't be allowed to do that on Rackham? It's a login node. No, that can't be right.
 
 
 
