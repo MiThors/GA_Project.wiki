@@ -38,7 +38,7 @@ Quast isn't installed on Snowy, so I suppose I just need to run it in the comman
 
 The TA helped me, I needed to send quast to the file within snowy specifically. So that's running now, and I can move on to checking the quality of the bin. 
 
-## 
+## CheckM
 
 
 
