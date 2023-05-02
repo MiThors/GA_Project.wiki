@@ -14,6 +14,14 @@ My "raw" notes from working sessions which are more detailed but also messier as
 * `sbatch sbatch_script.sh`
 * `squeue -M snowy -u thors`
 
+# 05/02
+The quality all looks good, so I can move on to the annotation. From the quality the important stuff is the N50 value and the contig lengths, there isn't anything else really that we care about. 
+
+## prokka
+For the annotation. The website says that UPPMAX doesn't have it, but it actually does just under `module load prokka`, and the version from `module avail` says it is `1.45-5b58020`. But it does look simple to run.
+
+
+
 # 04/25
 The results from the binning didn't show up in the output directory I specified. Which was: `GA_Project/01_analyses/02_binning/tmp/`. Slurm says it got 51 bins, though. 
 
