@@ -34,6 +34,8 @@ done`
 
 Where I'm making an index for each bin, and then mapping the D1 and D2 RNA paired reads to each bin individually. Which has miraculously seemed to work on the first try. It is! Though I messed up on the naming conventions and shall certainly have to change that, which is irritating. Oh well. You live and you learn. 
 
+I have time, so I'm going to look up how HTSeq works.
+
 
 
 
