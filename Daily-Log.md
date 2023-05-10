@@ -1,18 +1,5 @@
 My "raw" notes from working sessions which are more detailed but also messier as I figure things out. See [Analyses Summaries](https://github.com/MiThors/GA_Project/wiki/Analyses-Summaries) for more structured overall information on each of the analyses I ran. 
 
-# General
-## Git
-* `git pull origin main` -> at the start of sessions
-* `git status` -> see what's happening
-* `git add [name]`
-* `git commit -m "[message]"`
-* `git push origin main` -> at the end of sessions
-
-* If it comes up again, the SRA thing ending with 29 is D1, so the other one is D3. 
-
-## Batch
-* `sbatch sbatch_script.sh`
-* `squeue -M snowy -u thors`
 
 # 05/10
 I am continuing to work on prokka.
@@ -46,6 +33,16 @@ samtools idxstats map_D3_bin$i.bam > map_D3_bin$i.stats
 done`
 
 Where I'm making an index for each bin, and then mapping the D1 and D2 RNA paired reads to each bin individually. Which has miraculously seemed to work on the first try. It is! Though I messed up on the naming conventions and shall certainly have to change that, which is irritating. Oh well. You live and you learn. 
+
+
+
+
+
+
+
+
+
+
 
 # 05/02
 The quality all looks good, so I can move on to the annotation. From the quality the important stuff is the N50 value and the contig lengths, there isn't anything else really that we care about. 
