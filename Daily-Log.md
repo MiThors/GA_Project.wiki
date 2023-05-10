@@ -17,6 +17,8 @@ My "raw" notes from working sessions which are more detailed but also messier as
 # 05/10
 I am continuing to work on prokka.
 
+So I was originally going to run it on the entire assembled genome, but the TA explained that it would be better to run it on the individual bins, to see the functions of them separately. So instead of my original plan, I'm using a for loop. Now, while that runs I'll make a start on mapping.
+
 # 05/02
 The quality all looks good, so I can move on to the annotation. From the quality the important stuff is the N50 value and the contig lengths, there isn't anything else really that we care about. 
 
