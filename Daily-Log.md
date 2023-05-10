@@ -14,6 +14,9 @@ My "raw" notes from working sessions which are more detailed but also messier as
 * `sbatch sbatch_script.sh`
 * `squeue -M snowy -u thors`
 
+# 05/10
+I am continuing to work on prokka.
+
 # 05/02
 The quality all looks good, so I can move on to the annotation. From the quality the important stuff is the N50 value and the contig lengths, there isn't anything else really that we care about. 
 
