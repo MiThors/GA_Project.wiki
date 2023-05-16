@@ -28,3 +28,18 @@ I used Trimmomatic to trim the RNA sequences, one command for D1 and one for D3.
 # Trimmed RNA Quality Check
 After the trimming, the quality of the RNA was much improved:
 
+![QC_After_11](https://github.com/MiThors/GA_Project/assets/128710667/e43414e7-f040-4f0e-abc8-142151541d4a)
+
+Location: D1, Forward strand
+
+![QC_After_12](https://github.com/MiThors/GA_Project/assets/128710667/e5b02d00-f5f5-4012-954e-febdc01196e0)
+
+Location: D1, Reverse strand
+
+![QC_After_31](https://github.com/MiThors/GA_Project/assets/128710667/512526bf-1121-45a6-a00c-cc7555b0b4d0)
+
+Location: D3, Forward strand
+
+![QC_After_32](https://github.com/MiThors/GA_Project/assets/128710667/a5934e7b-ddde-4c9d-8eab-27ce8dba17b3)
+
+Location: D3, Reverse strand
