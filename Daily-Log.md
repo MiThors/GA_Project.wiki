@@ -1,6 +1,14 @@
 My "raw" notes from working sessions which are more detailed but also messier as I figure things out. See [Analyses Summaries](https://github.com/MiThors/GA_Project/wiki/Analyses-Summaries) for more structured overall information on each of the analyses I ran. 
 
 
+# 05/16
+It seems I entirely forgot to update this as I worked, so what I've done since then is:
+* Ran HTSeq, seperately on the two sample locations (as the RNA was still split on that, and it'll be interesting to see how the expression differs over those areas. It is also done for each bin individually.)
+* Ran PhyloPhlan, for which I needed to edit the symlinks myself, because it was breaking and creating a file called *.faa, which obviously didn't exist. There were also some temporary files that were not deleted, so I deleted those symlinks and it worked. 
+
+## Phylophlan
+I've looked at the tree file, it worked and it seems fine, now I'm going to do the final step that was added on the slack.
+
 # 05/10
 I am continuing to work on prokka.
 
