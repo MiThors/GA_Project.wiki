@@ -6,19 +6,19 @@ The data I was given was split across two sampling locations, D1 and D3 (see [th
 
 I used FastQC to obtain a quality report for both the pre-trimmed DNA and the untrimmed RNA. As expected, the pre-trimmed DNA had very good quality scores (see my `00_quality_check` folder in analyses) while the RNA had very bad quality at the ends of the sequences, so those would need to be trimmed:
 
-![Location: D1, Forward strand](https://github.com/MiThors/GA_Project/assets/128710667/8d32613d-cce4-4eeb-9f16-306395e114fd | width=100)
+![Location: D1, Forward strand](https://github.com/MiThors/GA_Project/assets/128710667/8d32613d-cce4-4eeb-9f16-306395e114fd)
 
 Location: D1, Forward strand
 
-![Location: D1, Reverse strand](https://github.com/MiThors/GA_Project/assets/128710667/b6e8a543-9fc0-4828-b49d-a293fcfbc27e | width=100)
+![Location: D1, Reverse strand](https://github.com/MiThors/GA_Project/assets/128710667/b6e8a543-9fc0-4828-b49d-a293fcfbc27e)
 
 Location: D1, Reverse strand
 
-![Location: D3, Forward strand](https://github.com/MiThors/GA_Project/assets/128710667/43680c52-43c5-4b29-9717-a45c8968efa3 | width=100)
+![Location: D3, Forward strand](https://github.com/MiThors/GA_Project/assets/128710667/43680c52-43c5-4b29-9717-a45c8968efa3)
 
 Location: D3, Forward strand
 
-![Location: D3, Reverse strand](https://github.com/MiThors/GA_Project/assets/128710667/721ca848-67ad-4798-8a43-6faedd471320 | width=100)
+![Location: D3, Reverse strand](https://github.com/MiThors/GA_Project/assets/128710667/721ca848-67ad-4798-8a43-6faedd471320)
 
 Location: D3, Reverse strand
 
