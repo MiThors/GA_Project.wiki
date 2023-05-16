@@ -53,3 +53,11 @@ I decided to assemble the DNA from D1 and D3 together, otherwise known as co-ass
 I ran QUAST (specifically metaquast as this is a metagenome assembly) to assess the quality of my assembly, which if you do not supply it with a reference genome will automatically use BLASTN to download references for you. However, I set the maximum value for references to 0 (with `--max-ref-number 0`) because only a small number of the contigs were mapping to references. I think this is because this analysis sequenced many genomes from uncultivated "microbial dark matter", so they were not aligning well. And so I ran it without references, to still get the vital statistics I needed to asses its quality.
 
 My final assembly had 355,398 contigs, an N50 value of 1514 and no mismatches. 
+
+# Binning
+I used my co-assembled metagenome to run the binning with MetaBAT2, so I got 51 bins comprised of genomes from both sampling locations. MetaBAT includes parameter optimisation, so there was little for me to do other than run it and check the quality afterwards to make sure it was working well.
+
+## Binning Quality
+This was the main report I received from CheckM:
+
+![CheckM](https://github.com/MiThors/GA_Project/assets/128710667/2c6ba63d-1432-453a-8f4a-c67e139b1b7b)
