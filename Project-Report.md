@@ -47,6 +47,9 @@ Location: D3, Reverse strand
 And so, I moved on to the next steps.
 
 # Metagenome Assembly
-I decided to assemble the DNA from D1 and D3 together, otherwise known as co-assembly. This allows us to have greater coverage for assembling all the genomes, and while we're only working with two sampling locations here, the extra coverage would still be useful. Additionally, this was the method done in the original paper, so I decided that it would be a good idea to go ahead with that. I 
+I decided to assemble the DNA from D1 and D3 together, otherwise known as co-assembly. This allows us to have greater coverage for assembling all the genomes, and while we're only working with two sampling locations here, the extra coverage would still be useful. Additionally, this was the method done in the original paper, so I decided that it would be a good idea to go ahead and do that with Megahit. I then ran my binning step and evaluated the quality of both the assembly and binning together, but I'm putting the quality summary here for clarity.
 
-My final assembly had 752,846 contigs. I ran my binning step 
+## Assembly Quality
+I ran QUAST (specifically metaquast as this is a metagenome assembly) to assess the quality of my assembly, which if you do not supply it with a reference genome will automatically use BLASTN to download references for you. However, I set the maximum value for references to 0 (with `--max-ref-number 0`) because only a small number of the contigs were mapping to references. I think this is because this analysis sequenced many genomes from uncultivated "microbial dark matter", so they were not aligning well. And so I ran it without references, to still get the vital statistics I needed to asses its quality.
+
+My final assembly had 355,398 contigs, an N50 value of 1514 and no mismatches. 
