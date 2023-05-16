@@ -40,6 +40,7 @@ samtools idxstats map_D3_bin$i.bam > map_D3_bin$i.stats
 
 done```
 
+
 Where I'm making an index for each bin, and then mapping the D1 and D2 RNA paired reads to each bin individually. Which has miraculously seemed to work on the first try. It is! Though I messed up on the naming conventions and shall certainly have to change that, which is irritating. Oh well. You live and you learn. 
 
 I have time, so I'm going to look up how HTSeq works.
@@ -90,7 +91,7 @@ The TA helped me, I needed to send quast to the file within snowy specifically. 
 I need to make the soft links removing the `.` from the names of the bin files first. 
 
 Info on the local database from the help:
-`Create a directory to hold your data, typically this would be found in your storage project.  Also, load the module.
+```Create a directory to hold your data, typically this would be found in your storage project.  Also, load the module.
 
     cd <your storage project>
     mkdir CheckM_data
@@ -114,7 +115,7 @@ Once you have the data copied or downloaded, unpack it into its own subdirectory
 
 Then tell CheckM about the data location.
 
-    checkm data setRoot $PWD`
+    checkm data setRoot $PWD```
 
 
 
