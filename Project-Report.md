@@ -6,7 +6,7 @@ The data I was given was split across two sampling locations, D1 and D3 (see [th
 
 I used FastQC to obtain a quality report for both the pre-trimmed DNA and the untrimmed RNA. As expected, the pre-trimmed DNA had very good quality scores (see my `00_quality_check` folder in analyses) while the RNA had very bad quality at the ends of the sequences, so those would need to be trimmed:
 
-<img src="https://github.com/MiThors/GA_Project/assets/128710667/8d32613d-cce4-4eeb-9f16-306395e114fd" width="200">
+<img src="https://github.com/MiThors/GA_Project/assets/128710667/8d32613d-cce4-4eeb-9f16-306395e114fd" width="400">
 
 Location: D1, Forward strand
 
