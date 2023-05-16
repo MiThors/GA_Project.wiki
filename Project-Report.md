@@ -43,3 +43,10 @@ Location: D3, Forward strand
 <img src="https://github.com/MiThors/GA_Project/assets/128710667/a5934e7b-ddde-4c9d-8eab-27ce8dba17b3" width="550">
 
 Location: D3, Reverse strand
+
+And so, I moved on to the next steps.
+
+# Metagenome Assembly
+I decided to assemble the DNA from D1 and D3 together, otherwise known as co-assembly. This allows us to have greater coverage for assembling all the genomes, and while we're only working with two sampling locations here, the extra coverage would still be useful. Additionally, this was the method done in the original paper, so I decided that it would be a good idea to go ahead with that. I 
+
+My final assembly had 752,846 contigs. I ran my binning step 
