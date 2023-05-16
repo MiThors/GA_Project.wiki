@@ -8,13 +8,19 @@ I used FastQC to obtain a quality report for both the pre-trimmed DNA and the un
 
 ![Location: D1, Forward strand](https://github.com/MiThors/GA_Project/assets/128710667/8d32613d-cce4-4eeb-9f16-306395e114fd)
 
+Location: D1, Forward strand
 
 ![Location: D1, Reverse strand](https://github.com/MiThors/GA_Project/assets/128710667/b6e8a543-9fc0-4828-b49d-a293fcfbc27e)
 
+Location: D1, Reverse strand
 
 ![Location: D3, Forward strand](https://github.com/MiThors/GA_Project/assets/128710667/43680c52-43c5-4b29-9717-a45c8968efa3)
 
+Location: D3, Forward strand
+
 ![Location: D3, Reverse strand](https://github.com/MiThors/GA_Project/assets/128710667/721ca848-67ad-4798-8a43-6faedd471320)
+
+Location: D3, Reverse strand
 
 # RNA Trimming
 I used Trimmomatic to trim the RNA sequences, one command for D1 and one for D3. I ran it paired-end, with both the forward and reverse files. The original paper sequenced them with HiSeq, so I specified to use the TruSeq3 adapter file. 
