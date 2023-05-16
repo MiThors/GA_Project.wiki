@@ -16,29 +16,29 @@ So I was originally going to run it on the entire assembled genome, but the TA e
 
 ## BWA
 So the core of the code I need is something like this:
-`or i in bin*;
-do
+`or i in bin*;`
+`do`
 
-n=$((n+1))
-bwa index $i
+`n=$((n+1))`
+`bwa index $i`
 
-# D1
-bwa mem -t 2 $i \
-$SRCDIR$RNA/RNA_trimmed_D1_1.fastq.gz \
-$SRCDIR$RNA/RNA_trimmed_D1_2.fastq.gz \
-| samtools view -b - | samtools sort -o map_D1_bin$i.bam -
-samtools index map_D1_bin$i.bam
-samtools idxstats map_D1_bin$i.bam > map_D1_bin$i.stats
+`# D1`
+`bwa mem -t 2 $i \`
+`$SRCDIR$RNA/RNA_trimmed_D1_1.fastq.gz \`
+`$SRCDIR$RNA/RNA_trimmed_D1_2.fastq.gz \`
+`| samtools view -b - | samtools sort -o map_D1_bin$i.bam -`
+`samtools index map_D1_bin$i.bam`
+`samtools idxstats map_D1_bin$i.bam > map_D1_bin$i.stats`
 
-# D2
-bwa mem -t 2 $i \
-$SRCDIR$RNA/RNA_trimmed_D3_1.fastq.gz \
-$SRCDIR$RNA/RNA_trimmed_D3_2.fastq.gz \
-| samtools view -b - | samtools sort -o map_D3_bin$i.bam -
-samtools index map_D3_bin$i.bam
-samtools idxstats map_D3_bin$i.bam > map_D3_bin$i.stats
+`# D2`
+`bwa mem -t 2 $i \`
+`$SRCDIR$RNA/RNA_trimmed_D3_1.fastq.gz \`
+`$SRCDIR$RNA/RNA_trimmed_D3_2.fastq.gz \`
+`| samtools view -b - | samtools sort -o map_D3_bin$i.bam -`
+`samtools index map_D3_bin$i.bam`
+`samtools idxstats map_D3_bin$i.bam > map_D3_bin$i.stats`
 
-done`
+`done`
 
 Where I'm making an index for each bin, and then mapping the D1 and D2 RNA paired reads to each bin individually. Which has miraculously seemed to work on the first try. It is! Though I messed up on the naming conventions and shall certainly have to change that, which is irritating. Oh well. You live and you learn. 
 
