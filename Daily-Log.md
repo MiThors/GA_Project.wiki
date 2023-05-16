@@ -9,6 +9,8 @@ It seems I entirely forgot to update this as I worked, so what I've done since t
 ## Phylophlan
 I've looked at the tree file, it worked and it seems fine, now I'm going to do the final step that was added on the slack.
 
+That has been breaking for the entire lab, and so I'm going to move on from that now and focus on some data management (I hit the limit on data in the login node, so I need to delete some intermediates and zip some large bam files) and then work on the presentation part of the project.
+
 # 05/10
 I am continuing to work on prokka.
 
