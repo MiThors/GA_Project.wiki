@@ -10,15 +10,15 @@ I used FastQC to obtain a quality report for both the pre-trimmed DNA and the un
 
 Location: D1, Forward strand
 
-![Location: D1, Reverse strand](https://github.com/MiThors/GA_Project/assets/128710667/b6e8a543-9fc0-4828-b49d-a293fcfbc27e)
+<img src="https://github.com/MiThors/GA_Project/assets/128710667/b6e8a543-9fc0-4828-b49d-a293fcfbc27e" width="550">
 
 Location: D1, Reverse strand
 
-![Location: D3, Forward strand](https://github.com/MiThors/GA_Project/assets/128710667/43680c52-43c5-4b29-9717-a45c8968efa3)
+<img src="https://github.com/MiThors/GA_Project/assets/128710667/43680c52-43c5-4b29-9717-a45c8968efa3" width="550">
 
 Location: D3, Forward strand
 
-![Location: D3, Reverse strand](https://github.com/MiThors/GA_Project/assets/128710667/721ca848-67ad-4798-8a43-6faedd471320)
+<img src="https://github.com/MiThors/GA_Project/assets/128710667/721ca848-67ad-4798-8a43-6faedd471320" width="550">
 
 Location: D3, Reverse strand
 
@@ -28,18 +28,18 @@ I used Trimmomatic to trim the RNA sequences, one command for D1 and one for D3.
 # Trimmed RNA Quality Check
 After the trimming, the quality of the RNA was much improved:
 
-![QC_After_11](https://github.com/MiThors/GA_Project/assets/128710667/e43414e7-f040-4f0e-abc8-142151541d4a)
+<img src="https://github.com/MiThors/GA_Project/assets/128710667/e43414e7-f040-4f0e-abc8-142151541d4a" width="550">
 
 Location: D1, Forward strand
 
-![QC_After_12](https://github.com/MiThors/GA_Project/assets/128710667/e5b02d00-f5f5-4012-954e-febdc01196e0)
+<img src="https://github.com/MiThors/GA_Project/assets/128710667/e5b02d00-f5f5-4012-954e-febdc01196e0" width="550">
 
 Location: D1, Reverse strand
 
-![QC_After_31](https://github.com/MiThors/GA_Project/assets/128710667/512526bf-1121-45a6-a00c-cc7555b0b4d0)
+<img src="https://github.com/MiThors/GA_Project/assets/128710667/512526bf-1121-45a6-a00c-cc7555b0b4d0" width="550">
 
 Location: D3, Forward strand
 
-![QC_After_32](https://github.com/MiThors/GA_Project/assets/128710667/a5934e7b-ddde-4c9d-8eab-27ce8dba17b3)
+<img src="https://github.com/MiThors/GA_Project/assets/128710667/a5934e7b-ddde-4c9d-8eab-27ce8dba17b3" width="550">
 
 Location: D3, Reverse strand
