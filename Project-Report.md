@@ -65,12 +65,16 @@ This was the main report I received from CheckM:
 Some of the bins were not able to be phylogenetically placed but most were and for the most part, the completeness was pretty good. Some of the bins obviously had lower completeness, which if I were to do additional improvements to this method, I would consider removing them and seeing if it changed the further analyses. As it was, I deemed that it was of sufficiently high quality to keep going.
 
 # Annotation
-I annotated the DNA, by bin, to get functions for genes found there. I got all the .fna files with the genomes and the .gff containing the annotations to use in further steps. 
+I annotated the DNA, by bin, to get functions for genes found there using Prokka. I got all the .fna files with the genomes and the .gff containing the annotations to use in further steps. 
 
 # Mapping
-I mapped the trimmed RNA reads to the 
+I used BWA and mapped the trimmed RNA reads, by sample location, to the 51 bins from the previous step.
 
 # Read Counting
+Using the mapped RNA and the annotated DNA, I ran HTSeq to count the expression levels of the RNA in each bin by location. 
+
 ![Fig_Read_counts](https://github.com/MiThors/GA_Project/assets/128710667/6910430a-d315-4910-854b-4e1e11ea4bad)
 
 # Phylogenetic Placement of Bins
+I was able to create a phylogeny using PhyloPlan, but was unfortunately unable to run the script to determine the phylogenetic classification of the bins. But, the bins are related to each other as:
+![01_bestTree_mtgenome_refined](https://github.com/MiThors/GA_Project/assets/128710667/bc7d94cd-8ba4-4c97-befc-89e90eecc0c5)
