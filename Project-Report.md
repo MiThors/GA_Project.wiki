@@ -75,8 +75,7 @@ Some of the bins were not able to be phylogenetically placed but most were and f
 # Annotation
 I annotated the DNA, by bin, to get functions for genes found there using Prokka. I got all the .fna files with the genomes and the .gff containing the annotations to use in further steps. An example of the outputs for the first bin is:
 
-![Annotation](https://github.com/MiThors/GA_Project/assets/128710667/4875395b-d4ab-43ea-a7b9-a90b4049e1a4)
-
+![Annotation](https://github.com/MiThors/GA_Project/assets/128710667/07ac0190-e001-403e-903c-3ee579caf3e6)
 
 # Mapping
 I used BWA and mapped the trimmed RNA reads, by sample location, to the 51 bins from the previous step.
