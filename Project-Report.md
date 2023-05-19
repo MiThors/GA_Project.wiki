@@ -4,7 +4,7 @@ See [Project Plan](https://github.com/MiThors/GA_Project/wiki/Project-Plan) for 
 The data I was given was split across two sampling locations, D1 and D3 (see [the original paper](https://doi.org/10.1128/mBio.01017-17)) with both DNA and RNA samples taken. The DNA came pre-trimmed, the RNA didn't. So, the first step was checking the quality of contigs.
 
 
-I used FastQC to obtain a quality report for both the pre-trimmed DNA and the untrimmed RNA. As expected, the pre-trimmed DNA had very good quality scores (see my `00_quality_check` folder in analyses) while the RNA had very bad quality at the ends of the sequences, so those would need to be trimmed:
+I used FastQC to obtain a quality report for both the pre-trimmed DNA and the untrimmed RNA. As expected, the pre-trimmed DNA had very good quality scores (being already pre-processed) while the RNA had very bad quality at the ends of the sequences, so those would need to be trimmed:
 
 <img src="https://github.com/MiThors/GA_Project/assets/128710667/8d32613d-cce4-4eeb-9f16-306395e114fd" width="550">
 
@@ -50,9 +50,17 @@ And so, I moved on to the next steps.
 I decided to assemble the DNA from D1 and D3 together, otherwise known as co-assembly. This allows us to have greater coverage for assembling all the genomes, and while we're only working with two sampling locations here, the extra coverage would still be useful. Additionally, this was the method done in the original paper, so I decided that it would be a good idea to go ahead and do that with Megahit. I then ran my binning step and evaluated the quality of both the assembly and binning together, but I'm putting the quality summary here for clarity.
 
 ## Assembly Quality
-I ran QUAST (specifically metaquast as this is a metagenome assembly) to assess the quality of my assembly, which if you do not supply it with a reference genome will automatically use BLASTN to download references for you. However, I set the maximum value for references to 0 (with `--max-ref-number 0`) because only a small number of the contigs were mapping to references. I think this is because this analysis sequenced many genomes from uncultivated "microbial dark matter", so they were not aligning well. And so I ran it without references, to still get the vital statistics I needed to asses its quality.
+I ran QUAST (specifically metaquast as this is a metagenome assembly) to assess the quality of my assembly, which if you do not supply it with a reference genome will automatically use BLASTN to download references for you. However, I set the maximum value for references to 0 (with `--max-ref-number 0`) because only a small number of the contigs were mapping to references. I think this is because this analysis sequenced many genomes from uncultivated "microbial dark matter", so they were not aligning well. And so I ran it without references, to still get the vital statistics I needed to assess its quality.
 
-My final assembly had 355,398 contigs, an N50 value of 1514 and no mismatches. 
+My final assembly statistics:
+ * 355,398 contigs
+ * N50 value: 1,514 
+ * N75 value: 794
+ * L50 value: 59,728
+ * L75 value: 169,144
+ * No mismatches
+
+The assembly seems to be well-covered by relatively sizeable contigs, so I determined that the quality was sufficient to continue with annotation after assessing the bins.
 
 # Binning
 I used my co-assembled metagenome to run the binning with MetaBAT2, so I got 51 bins comprised of genomes from both sampling locations. MetaBAT includes parameter optimisation, so there was little for me to do other than run it and check the quality afterwards to make sure it was working well.
