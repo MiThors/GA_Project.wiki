@@ -73,7 +73,7 @@ This was the main report I received from CheckM:
 Some of the bins were not able to be phylogenetically placed but most were and for the most part, the completeness was pretty good. Some of the bins obviously had lower completeness, which if I were to do additional improvements to this method, I would consider removing them and seeing if it changed the further analyses. As it was, I deemed that it was of sufficiently high quality to keep going.
 
 # Annotation
-I annotated the DNA, by bin, to get functions for genes found there using Prokka. I got all the .fna files with the genomes and the .gff containing the annotations to use in further steps. An example of the outputs for the first bin is:
+I annotated the DNA to get functions for genes found there using Prokka. I did it per bin, using the fasta files generated in the binning step. Prokka outputs a lot of files, the ones I cared about most being the .fna files with the genomes and the .gff containing the annotations to use in the read-counting step. An example of the outputs for the first bin is:
 
 ![Annotation](https://github.com/MiThors/GA_Project/assets/128710667/07ac0190-e001-403e-903c-3ee579caf3e6)
 
@@ -85,7 +85,7 @@ An example of how the files looked for bin 1 with both locations:
 ![Mapping](https://github.com/MiThors/GA_Project/assets/128710667/89c3241c-cd25-4a1e-a2dd-1153a500f661)
 
 # Read Counting
-Using the mapped RNA and the annotated DNA, I ran HTSeq to count the expression levels of the RNA in each bin by location. 
+Using the mapped RNA and the annotated DNA, I ran HTSeq to count the expression levels of the RNA in each bin, again by location.
 
 ![Fig_Read_counts](https://github.com/MiThors/GA_Project/assets/128710667/6910430a-d315-4910-854b-4e1e11ea4bad)
 
