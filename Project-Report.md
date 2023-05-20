@@ -78,14 +78,14 @@ I annotated the DNA to get functions for genes found there using Prokka. I did i
 ![Annotation](https://github.com/MiThors/GA_Project/assets/128710667/07ac0190-e001-403e-903c-3ee579caf3e6)
 
 # Mapping
-I used BWA and mapped the trimmed RNA reads, which were still split by sample location, to the 51 bins from the previous step. So I ended up with 102 BAM files, that I generated and indexed in this step using samtools so that the formatting would be correct for the read counting step. I also had it generate statistics on the indexed files, showing the number of mapped and unmapped reads for each reference sequence.
+I used BWA and mapped the trimmed RNA reads, which were still split by sample location, to the 51 bins from the previous step. I didn't combine the RNA into one so that after the mapping I could count the reads by location, to see what the differences between the sampling sites were. So I ended up with 102 BAM files, that I generated and indexed in this step using samtools so that the formatting would be correct for the read counting step. I also had it generate statistics on the indexed files, showing the number of mapped and unmapped reads for each reference sequence.
 
 An example of how the files looked for bin 1 with both locations:
 
 ![Mapping](https://github.com/MiThors/GA_Project/assets/128710667/89c3241c-cd25-4a1e-a2dd-1153a500f661)
 
 # Read Counting
-Using the mapped RNA and the annotated DNA, I ran HTSeq to count the expression levels of the RNA in each bin, again by location. HTSeq generated files with the read counts, and with that I could plot in R to produce this graphic for all of the 
+Using the mapped RNA and the annotated DNA, I ran HTSeq to count the expression levels of the RNA in each bin, again by location. HTSeq generated files with the read counts, and with that I could plot in R to produce this graphic for all of the bins, both locations, at the same time. 
 
 ![Fig_Read_counts](https://github.com/MiThors/GA_Project/assets/128710667/6910430a-d315-4910-854b-4e1e11ea4bad)
 
