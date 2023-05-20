@@ -89,7 +89,8 @@ Using the mapped RNA and the annotated DNA, I ran HTSeq to count the expression 
 
 ![read_counts_logged_D1](https://github.com/MiThors/GA_Project/assets/128710667/3f4ff22a-5023-49ef-8682-488e70201abb)
 
-![read_counts_logged_D3](https://github.com/MiThors/GA_Project/assets/128710667/340cdc00-bdec-45e6-b714-422b4b3420d8)
+
+![read_counts_logged_D3](https://github.com/MiThors/GA_Project/assets/128710667/8b989588-e7a0-4008-a77b-92e7e20148ae)
 
 
 
