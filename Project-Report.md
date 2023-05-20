@@ -103,4 +103,4 @@ To draw further conclusions based on the read counts, it would be informative to
 # Phylogenetic Placement of Bins
 I was able to create a phylogeny using PhyloPlan, but was unfortunately unable to run the script to determine the phylogenetic classification of the bins. But, the bins are related to each other as:
 
-![01_bestTree_mtgenome_refined](https://github.com/MiThors/GA_Project/assets/128710667/bc7d94cd-8ba4-4c97-befc-89e90eecc0c5)
+![01_bestTree_mtgenome_refined](https://github.com/MiThors/GA_Project/assets/128710667/d7876692-a91f-484d-8293-e84580a60f95)
