@@ -94,7 +94,7 @@ Using the mapped RNA and the annotated DNA, I ran HTSeq to count the expression 
 
 Both sample locations have similar patterns to their bins here and vary greatly by the bins. Before plotting I log-transformed the counts by log(count + 1), because there were a lot of 0s and a lot of very low values, so originally the histograms had only one large bin that was visible. With the transformation, some of the bins had very low total frequencies and not many high counts. 
 
-The reason for all the bins having most genes map with a very low count is likely due to this being a metagenomic study. Since we're mapping RNA from the entire sample onto only those contigs that form the different bins, some bins will be over-represented in the transcriptome and some will be underrepresented. This is still informative in suggesting which bins might have metabolically active microbes, like for example bin 21, 42, 44, 45, 21 and 23. 
+The reason for all the bins having most genes map with a very low count is likely due to this being a metagenomic study. Since we're mapping RNA from the entire sample onto only those contigs that form the different bins, some bins will be over-represented in the transcriptome and some will be underrepresented. This is still informative in suggesting which bins might have metabolically active microbes, like for example bins 42, 44, 45, 21 and 23. 
 
 To draw further conclusions based on the read counts, it would be informative to phylogenetically place the bins, and therefore that is the next step in this analysis. 
 
@@ -106,3 +106,5 @@ I was able to create a phylogeny using PhyloPhlan, but was unfortunately unable 
 I used the phylogenetic placements from CheckM, just out of interest to see how they may agree with or differ from the tree created by PhyloPhlan.
 
 The three archaea clades grouped apart from the bacteria, which makes sense. Then the bacteria grouped into two general clades, the classifications of which would probably have been more using PhyloPhlan and not CheckM. 
+
+Bins 21 and 23 were both ones that had a lot of read counts, both at low levels and also at slightly higher values. They were both classified as roots in CheckM, but placed within the bacterial clades on the phylogeny, relatively close to each other. This would make me suspect that they represent microbial taxa that are 
