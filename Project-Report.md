@@ -50,7 +50,7 @@ And so, I moved on to the next steps.
 I decided to assemble the DNA from D1 and D3 together, otherwise known as co-assembly. Co-assembly provides greater coverage for the assembly as a whole, as opposed to having less covered assemblies specific to sample location. And while I only worked with two sampling locations here, the extra coverage would still be useful. Additionally, this was the method done in the original paper, so I decided that it would be a good idea to go ahead and do that with Megahit. I then ran my binning step and evaluated the quality of both the assembly and binning together, but I'm putting the quality summary here for clarity.
 
 ## Assembly Quality
-I ran QUAST (specifically metaquast as this is a metagenome assembly) to assess the quality of my assembly, which will automatically use BLASTN to download references if not supplied with a reference genome. However, I set the maximum value for references to 0 (with `--max-ref-number 0`) because only a small number of the contigs were mapping to references. I think this is because this analysis sequenced many genomes from uncultivated "microbial dark matter", so they were not aligning well. And so I ran it without references, to still get the vital statistics I needed to assess its quality.
+I ran QUAST (specifically metaquast as this is a metagenome assembly) to assess the quality of my assembly, which will automatically use BLASTN to download references if not supplied with a reference genome. However, I set the maximum value for references to 0 (with `--max-ref-number 0`) because only a small number of the contigs were mapping to references. This could be because this analysis sequenced many genomes from uncultivated "microbial dark matter", so they were not aligning well. And so I ran it without references, to still get the vital statistics I needed to assess its quality.
 
 My final assembly statistics:
  * 355,398 contigs
@@ -76,7 +76,7 @@ This was the main report I received from CheckM:
 
 ![CheckM](https://github.com/MiThors/GA_Project/assets/128710667/2c6ba63d-1432-453a-8f4a-c67e139b1b7b)
 
-For the most part, the completeness of the bins was pretty good. Some of the bins obviously had lower completeness, which if I were to do additional improvements to this method, I would consider removing them and seeing if it changed the further analyses. As it was, I deemed that it was of sufficiently high quality to keep going.
+For the most part, the completeness of the bins was pretty good. Some of the bins obviously had lower completeness, which if I were to do additional improvements to this method, I would consider removing them and seeing if it changed the further analyses. As it was, I deemed that it was of sufficiently high quality to proceed.
 
 # Annotation
 I annotated the DNA to get functions for genes found there using Prokka. I did it per bin, using the fasta files generated in the binning step. Prokka outputs a lot of files, the ones I cared about most being the .fna files with the genomes and the .gff containing the annotations to use in the read-counting step. An example of the outputs for the first bin is:
