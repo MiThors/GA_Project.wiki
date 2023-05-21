@@ -105,4 +105,4 @@ I was able to create a phylogeny using PhyloPhlan, but was unfortunately unable 
 
 I used the phylogenetic placements from CheckM, just out of interest to see how they may agree with or differ from the tree created by PhyloPhlan.
 
-The three archaea clades 
+The three archaea clades grouped apart from the bacteria, which makes sense. Then the bacteria grouped into two general clades, the classifications of which would probably have been more using PhyloPhlan and not CheckM. 
