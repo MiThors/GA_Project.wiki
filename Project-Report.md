@@ -111,6 +111,6 @@ I was able to create a phylogeny using PhyloPhlan, but was unfortunately unable 
 
 I used the phylogenetic placements from CheckM, just out of interest to see how they may agree with or differ from the tree created by PhyloPhlan.
 
-The three archaea clades grouped apart from the bacteria, which makes sense. Then the bacteria grouped into two general clades, the classifications of which would probably have been more using PhyloPhlan and not CheckM. 
+The three archaea clades grouped apart from the bacteria, which makes sense. Then the bacteria grouped into two general clades, the classifications of which would probably have been more detailed and clear using PhyloPhlan and not CheckM. 
 
 Bins 21 and 23 were both ones that had a lot of read counts, both at low levels and also at slightly higher values. They were both classified as roots in CheckM, but placed within the bacterial clades on the phylogeny, relatively close to each other. This would make me suspect that they represent microbial taxa that are abundant in these samples, and responsible for a lot of the transcription and therefore metabolism in these sample locations. 
