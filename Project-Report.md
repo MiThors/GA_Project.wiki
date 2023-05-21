@@ -70,7 +70,7 @@ This was the main report I received from CheckM:
 
 ![CheckM](https://github.com/MiThors/GA_Project/assets/128710667/2c6ba63d-1432-453a-8f4a-c67e139b1b7b)
 
-Some of the bins were not able to be phylogenetically placed but most were and for the most part, the completeness was pretty good. Some of the bins obviously had lower completeness, which if I were to do additional improvements to this method, I would consider removing them and seeing if it changed the further analyses. As it was, I deemed that it was of sufficiently high quality to keep going.
+For the most part, the completeness of the bins was pretty good. Some of the bins obviously had lower completeness, which if I were to do additional improvements to this method, I would consider removing them and seeing if it changed the further analyses. As it was, I deemed that it was of sufficiently high quality to keep going.
 
 # Annotation
 I annotated the DNA to get functions for genes found there using Prokka. I did it per bin, using the fasta files generated in the binning step. Prokka outputs a lot of files, the ones I cared about most being the .fna files with the genomes and the .gff containing the annotations to use in the read-counting step. An example of the outputs for the first bin is:
