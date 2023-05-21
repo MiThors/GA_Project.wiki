@@ -104,3 +104,5 @@ I was able to create a phylogeny using PhyloPhlan, but was unfortunately unable 
 ![01_bestTree_mtgenome_refined](https://github.com/MiThors/GA_Project/assets/128710667/d7876692-a91f-484d-8293-e84580a60f95)
 
 I used the phylogenetic placements from CheckM, just out of interest to see how they may agree with or differ from the tree created by PhyloPhlan.
+
+The three archaea clades 
