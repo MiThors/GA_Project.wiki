@@ -60,6 +60,12 @@ My final assembly statistics:
  * L75 value: 169,144
  * No mismatches
 
+And the graph of the cumulative contig length:
+
+
+![Assembly](https://github.com/MiThors/GA_Project/assets/128710667/0a7ff567-ea58-4108-86b7-9b55bbbbd10f)
+
+
 The assembly seems to be well-covered by relatively sizeable contigs, so I determined that the quality was sufficient to continue with annotation after assessing the bins.
 
 # Binning
